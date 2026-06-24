@@ -1,0 +1,6 @@
+git clone <repo>
+cd AuthenticationMicroservice
+cp .env.example .env       # criar config a partir do template
+go mod download             # descarregar dependências
+migrate -path ./migrations -database "sqlite://./auth.db" up
+go run .

@@ -1,0 +1,16 @@
+# IDE
+.idea/
+*.iml
+
+# Binaries
+*.exe
+*.out
+*.db
+/bin/
+/tmp/
+
+# Environment
+.env
+
+# GeoIP database
+/data/*.mmdb
